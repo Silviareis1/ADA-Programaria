@@ -28,14 +28,14 @@ body {
 header {
    width: 100%;
    height: 100px;
+   padding: 10px;
    position: fixed;
    top: 0;
    z-index: 1000;
    background-color: #8d57ea;
    box-shadow: 0 2px 10px #00000055;
-   text-align: center;
-   line-height: 100px;
 }
+
 
 .card {
    width: 100%;
@@ -55,7 +55,7 @@ h1 {
    /* Para navegadores WebKit (Chrome, Safari) */
    color: transparent;
    /* Torna o texto transparente para mostrar o gradiente */
-   display: inline-block;
+   /* display: inline-block; */
    /* Garante que o background se aplique ao texto */
 }
 
@@ -89,7 +89,8 @@ h2 {
 
 main {
    width: 80%;
-   margin: 0 auto;
+   margin: auto;
+   margin-top: 150px;
 }
 
 section {
@@ -132,11 +133,11 @@ p {
    text-align: justify;
 }
 
-.principal {
-   margin-top: 150px;
+nav .menu {
+   margin-top: 10px;
 }
 
-.principal ul {
+.menu {
    display: flex;
    justify-content: space-around;
    align-items: center;
@@ -148,7 +149,7 @@ p {
    margin: 0 auto;
    border-radius: 10px;
    position: fixed;
-   top: 101px;
+   top: 90px;
    left: 0;
    right: 0;
    z-index: 1000;
@@ -156,14 +157,14 @@ p {
 }
 
 
-.principal a {
+.menu a {
    color: #ffffff;
    font-weight: normal;
    text-decoration: none;
    text-transform: uppercase;
 }
 
-.principal a:hover {
+.menu a:hover {
    color: #2a0074;
    font-weight: bolder;
    transition: 0.3s;
@@ -256,21 +257,18 @@ footer a:hover {
 }
 
 @media (min-width: 320px) and (max-width: 543px) {
-      main {
+   main {
       width: 95%;
    }
 
    header {
       width: 100%;
-      height: 80px;
-      text-align: center;
+      height: 100px;
    }
-   h1 {
-      font-size: 2.3rem;
-      text-align: center;
-      line-height: 25px;
-      padding: 20px 0;
 
+   h1 {
+      font-size: 2.7rem;
+      text-align: center;
    }
 
    h2 {
@@ -289,38 +287,26 @@ footer a:hover {
    p {
       font-size: 1.4rem;
    }
-   .titulo-amarelo, .titulo-verde, .titulo-vermelho {
+
+   .titulo-amarelo,
+   .titulo-verde,
+   .titulo-vermelho {
       font-size: 2rem;
    }
 
-   .principal ul {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      background-color: transparent;
-      max-width: 100%;
-      margin-top: 10px;
-      padding: 20;
-      gap: 2px;
-   }
-
-   .principal li {
-      background-color: #ff6cb5;
-      border-radius: 20px;
-      padding: 10px 100px;
-      border-radius: 20px;
-      width: 100%;
+   .menu {
       max-width: 100%;
       font-size: 1rem;
-      }
-   
+      gap: 10px;
+      border-radius: 0;
+   }
+
    .container {
-      margin-top: 190px;
+      margin-top: 150px;
    }
 
    section {
-      scroll-margin-top: 190px;
+      scroll-margin-top: 150px;
       padding: 20px 10px;
    }
 
@@ -346,9 +332,11 @@ footer a:hover {
    img {
       width: 100%;
    }
+
    .contato {
       margin: 5px;
    }
+
    footer {
       font-size: 1.4rem;
    }
@@ -365,13 +353,18 @@ footer a:hover {
       width: 100%;
       height: 100px;
       text-align: center;
-      
+
+   }
+
+   .menu {
+      width: 95%;
+      max-width: 95%;
    }
 
    h1 {
       font-size: 3.6rem;
       width: 100%;
-      padding:  0;
+      padding: 0;
    }
 
    h2 {
@@ -380,29 +373,14 @@ footer a:hover {
    }
 
    p {
-      font-size: 1.6rem
+      font-size: 1.9rem
    }
-   .titulo-amarelo, .titulo-verde, .titulo-vermelho {
+
+   .titulo-amarelo,
+   .titulo-verde,
+   .titulo-vermelho {
       font-size: 2.3rem;
    }
-
-    .principal ul {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      width: 95%;
-      max-width: 100%;
-   } 
-
-   .principal li {
-      border-radius: 20px;
-      width: 95%;
-      max-width: 100%;
-      font-size: 1rem;
-      border-radius: 20px;
-      font-size: 1.5rem;
-   }
-
 
    section {
       scroll-margin-top: 150px;
@@ -424,6 +402,11 @@ footer a:hover {
       text-align: center;
    }
 
+   .menu {
+      width: 95%;
+      max-width: 95%;
+   }
+
    h1 {
       font-size: 3.5rem;
    }
@@ -436,13 +419,10 @@ footer a:hover {
       font-size: 1.6rem;
    }
 
-   .titulo-amarelo, .titulo-verde, .titulo-vermelho {
+   .titulo-amarelo,
+   .titulo-verde,
+   .titulo-vermelho {
       font-size: 2.8rem;
-   }
-
-   .principal ul,li {
-      width: 95%;
-      max-width: 100%;
    }
 
    footer {

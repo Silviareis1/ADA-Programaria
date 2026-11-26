@@ -1,11 +1,13 @@
-document.getElementById("botaoEnviar").addEventListener("click", validaFormulario)
+const formulario = document.getElementById("formularioContato");
 
-function validaFormulario() {
-if(document.getElementById("nome").value != "" &&
-document.getElementById("email").value != "" &&
-document.getElementById("telefone").value != ""){
-   alert("Prontinho! Você receberá as novidades por e-mail.")
-}else{
-   alert("Por favor, preencha os campos obrigatórios.");
-}
-}
+formulario.addEventListener("submit", function (evento) {
+   evento.preventDefault();
+
+   if (!formulario.checkValidity()) {
+      formulario.reportValidity();
+      return;
+   }
+
+   alert("Prontinho! Você receberá as novidades por e-mail.");
+   formulario.reset();
+});
